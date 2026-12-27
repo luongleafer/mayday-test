@@ -15,7 +15,8 @@
     "test:w8": "jest --config jest.config.js --runInBand tests/integration/week8/lesion-episodes-locations.integration.js",
     "test:w9": "jest --config jest.config.js --runInBand tests/integration/week9/image-attachments-lesion-photos-uas7.integration.js",
     "test:w10": "jest --config jest.config.js --runInBand tests/integration/week10/prescriptions-lab-results-notifications.integration.js",
-    "check:adapter": "node scripts/check-adapter.js"
+    "check:adapter": "node scripts/check-adapter.js",
+    "test:patients": "jest --config jest.config.js --runInBand tests/integration/patients/search-sort.integration.js"
   },
   "keywords": [],
   "author": "",

@@ -2,7 +2,7 @@
 
 Tài liệu dành cho các đội **Backend** (Node.js, Java Spring Boot, v.v.) muốn chạy bộ kiểm thử API của dự án Mayday trên backend của mình. Bộ test dùng **Jest + Supertest**, gửi request HTTP tới service đang chạy và không import mã nguồn backend.
 
-> **Phạm vi hiện tại:** 1.728 test case thuộc Week 1–10.
+> **Phạm vi hiện tại:** 1.728 test case thuộc Week 1–10 và 36 test search/sort danh sách bệnh nhân (tổng 1.764).
 
 ---
 
@@ -130,6 +130,7 @@ npm run test:w7
 npm run test:w8
 npm run test:w9
 npm run test:w10
+npm run test:patients
 ```
 
 ### Liệt kê các suite Jest nhận diện được
@@ -158,6 +159,8 @@ Các file báo cáo được loại khỏi Git.
 
 ## 6. Phạm vi test hiện có
 
+Suite search/sort bệnh nhân chạy riêng bằng `npm run test:patients`. Xem [ma trận 36 ca và điều kiện setup](./PATIENT_SEARCH_SORT.md).
+
 | Tuần | Suite | Số case | Nội dung chính |
 |---|---|---:|---|
 | 1 | [auth.integration.js](./tests/integration/week1/auth.integration.js) | 144 | Signup, login, logout, OTP/password, tạo staff |
@@ -170,7 +173,8 @@ Các file báo cáo được loại khỏi Git.
 | 8 | [lesion-episodes-locations.integration.js](./tests/integration/week8/lesion-episodes-locations.integration.js) | 206 | Lesions, episodes, locations |
 | 9 | [image-attachments-lesion-photos-uas7.integration.js](./tests/integration/week9/image-attachments-lesion-photos-uas7.integration.js) | 302 | Upload, attachments, lesion photos, UAS7 |
 | 10 | [prescriptions-lab-results-notifications.integration.js](./tests/integration/week10/prescriptions-lab-results-notifications.integration.js) | 122 | Đơn thuốc, phiếu xét nghiệm, kết quả xét nghiệm, FCM token và thông báo |
-| **Tổng** |  | **1.728** | Đối chiếu ID và mã expected theo workbook |
+| Bổ sung | [search-sort.integration.js](./tests/integration/patients/search-sort.integration.js) | 36 | Danh sách bệnh nhân: search, sort, phân trang, bộ lọc và quyền truy cập |
+| **Tổng** |  | **1.764** | 1.728 case theo workbook + 36 case hồi quy bổ sung |
 
 ---
 
